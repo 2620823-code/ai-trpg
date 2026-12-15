@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "purpose": "Bottomway village PNG asset staging; existing gameplay scene and NPC interaction layer remain authoritative.",
+  "tileSize": 32,
+  "atlases": [
+    {
+      "path": "bottomway_tiles_32px_atlas.png",
+      "category": "tiles",
+      "intendedUse": "terrain, paths, water, shore and bridges"
+    },
+    {
+      "path": "bottomway_buildings_atlas.png",
+      "category": "buildings",
+      "intendedUse": "shop, guild, library, shrine, training hall and houses"
+    },
+    {
+      "path": "bottomway_nature_atlas.png",
+      "category": "nature",
+      "intendedUse": "trees, rocks, grass and flowers"
+    }
+  ],
+  "integrationNotes": [
+    "The supplied Korean village map image is a composite screenshot containing HUD, dialogue and a 64-map selector; it must not be used as a scene background.",
+    "The existing app renders village NPCs, facility hotspots and player movement as independent live layers; keep those layers separate from background artwork.",
+    "Do not replace named NPC portraits with generic NPC sprites.",
+    "Do not replace the existing player SVG until its directional animation mapping has been verified.",
+    "Keep the existing 64-map world map and forest/interior scene routing unchanged."
+  ]
+}
